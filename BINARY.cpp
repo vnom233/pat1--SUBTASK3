@@ -4,7 +4,7 @@
 using namespace std;
 
 
-string decToBin(int num) //a string to convert decimal to binary
+string decToBin(int num) // a string to convert decimal to binary
 { // for a number to be 0 if binary is 0
     if (num == 0)
         return "0";
@@ -24,7 +24,7 @@ string decToBin(int num) //a string to convert decimal to binary
 
 int binToDec(string bin)//  a function to convert binary to decimal
 {
-    int num = 0;
+    int num = 0;// variable for number
 
     for (int i = 0; i < bin.length(); i++)
     {
