@@ -36,7 +36,7 @@ int binToDec(string bin)//  a function to convert binary to decimal
 
 int main()
 {
-    int choice;
+    int choice;// to allow input for a choice by a user
 //to display the menu
     cout << "--- Menu ---\n";
     cout << "1. Decimal to Binary\n";
@@ -47,7 +47,7 @@ int main()
     if (choice == 1)
     {
         int n;
-        cout << " please Enter a decimal number: ";
+        cout << " please Enter a decimal number : ";
         cin >> n;
 
         cout << "Binary: " << decToBin(n) << endl;
