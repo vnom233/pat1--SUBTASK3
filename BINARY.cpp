@@ -55,7 +55,7 @@ int main()
     else if (choice == 2)
     {
         string b;
-        cout << "please Enter binary number: ";
+        cout << "please Enter binary number: ";//for allowing input for a binary number 
         cin >> b;
 
         cout << "Decimal : " << binToDec(b) << endl;
