@@ -24,7 +24,7 @@ string decToBin(int num) // a string to convert decimal to binary
 
 int binToDec(string bin)//  a function to convert binary to decimal
 {
-    int num = 0;// variable for number
+    int num = 0;// variable for the number
 
     for (int i = 0; i < bin.length(); i++)
     {
@@ -55,10 +55,10 @@ int main()
     else if (choice == 2)
     {
         string b;
-        cout << "Enter binary number: ";
+        cout << "please Enter binary number: ";
         cin >> b;
 
-        cout << "Decimal: " << binToDec(b) << endl;
+        cout << "Decimal : " << binToDec(b) << endl;
     }
     //output to be displayed if the input is invalid
     else
