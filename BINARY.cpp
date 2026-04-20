@@ -63,7 +63,7 @@ int main()
     //output to be displayed if the input is invalid
     else
     {
-        cout << "Invalid choice." << endl;
+        cout << "Invalid choice." << endl;//to output invalid choice if  for incorrect output
     }
 
     cout<<"\n------------------------------"<<endl;
